@@ -1,0 +1,12 @@
+{
+  "name": "longtail-scout",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Grounded due-diligence agent for long-tail Solana tokens. Every number in the memo is traceable to a Coingecko / GeckoTerminal / Solana RPC call.",
+  "scripts": {
+    "scan": "node cli.mjs",
+    "serve": "node server.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
